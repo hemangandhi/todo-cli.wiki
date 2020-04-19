@@ -171,3 +171,5 @@ Why did the open-source community decide that this was a necessity when they bui
 For that matter, who _are_ Rust's predecessors? Some would consider the target runtime and argue that Rust was designed as a safer version of C or C++, while others would consider the type system and argue that it's supposed to be a faster and more boardly usable Haskell. A third subset might even see Rust as a successor to Python or JavaScript. Are any of them _objectively_ right or wrong? Or will Rust continue to defy our attempts to classify it as the successor to any one particular language?
 
 Also, will this go a week without name-dropping catagory theory? How deeply nested will the asides be?
+
+And will Heman and Hari be able to easily collaborate on a wiki?
